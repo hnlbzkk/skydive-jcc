@@ -1,0 +1,67 @@
+{
+  "id": "jcc",
+  "name": "金铲铲之战",
+  "shortName": "金铲铲",
+  "category": "games",
+  "aliases": [
+    "金铲铲",
+    "Fight for the Golden Spatula",
+    "FFGS",
+    "jcc",
+    "金铲铲之战 PC 版"
+  ],
+  "description": {
+    "zh-CN": "从第一轮买牌上场，到看懂一场战斗和一局排名。按场景查国服 PC 版基础玩法。"
+  },
+  "website": "https://jcc.qq.com/",
+  "os": [
+    "windows"
+  ],
+  "brandColor": "#176558",
+  "sections": [
+    {
+      "id": "basics",
+      "title": {
+        "zh-CN": "第一次上棋盘"
+      },
+      "skills": [
+        "first-game",
+        "hud",
+        "shop",
+        "deployment"
+      ]
+    },
+    {
+      "id": "team",
+      "title": {
+        "zh-CN": "把队伍变强"
+      },
+      "skills": [
+        "stars-traits",
+        "economy",
+        "items"
+      ]
+    },
+    {
+      "id": "events",
+      "title": {
+        "zh-CN": "遇到选择时"
+      },
+      "skills": [
+        "carousel-loot",
+        "augments"
+      ]
+    },
+    {
+      "id": "review",
+      "title": {
+        "zh-CN": "看懂对局和复盘"
+      },
+      "skills": [
+        "combat",
+        "modes",
+        "glossary"
+      ]
+    }
+  ]
+}

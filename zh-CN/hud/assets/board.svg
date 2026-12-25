@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="662" viewBox="0 0 1120 662" role="img" aria-labelledby="title desc">
+  <title id="title">第一轮读盘练习 · 已有一个空位</title>
+  <desc id="desc">准备阶段还剩九秒。场上五人，上限六人。备战席有一个远程棋子，把它放到己方后排空位即可满员。等级六，经验八点，升到下一级需要二十点。商店中的候选英雄还没有买。</desc>
+  <defs>
+    <pattern id="grid" width="76" height="44" patternUnits="userSpaceOnUse">
+      <path d="M19 0H57L76 22 57 44H19L0 22Z" fill="none" stroke="#b9d7cb" stroke-width="1.2"/>
+    </pattern>
+    <marker id="arrow" markerWidth="8" markerHeight="8" refX="5" refY="3" orient="auto"><path d="M0 0L6 3 0 6Z" fill="#b44821"/></marker>
+  </defs>
+  <rect width="1120" height="662" rx="20" fill="#f2f5ef"/>
+  <g font-family="Microsoft YaHei, Noto Sans CJK SC, PingFang SC, sans-serif" fill="#163b37" font-size="19">
+    <path d="M0 20Q0 0 20 0H1100Q1120 0 1120 20V81H0Z" fill="#103c39"/>
+    <text x="32" y="51" font-size="29" font-weight="bold" fill="white">读棋盘 · 先找空位</text>
+    <text x="1087" y="49" text-anchor="end" fill="#c5e5d8" font-size="20">练习示意图　位置和数值仅供举例</text>
+    <rect x="26" y="103" width="224" height="335" rx="14" fill="#ffffff"/>
+    <text x="47" y="144" font-size="22" font-weight="bold">羁绊与装备</text>
+    <path d="M47 161H229M47 287H229" stroke="#d6e3df" stroke-width="2"/>
+    <text x="47" y="198" fill="#42645d">羁绊人数</text>
+    <text x="47" y="246" font-size="30" font-weight="bold" fill="#176557">2 / 4</text>
+    <text x="47" y="326" fill="#42645d">装备区</text>
+    <g fill="#fff5d9" stroke="#b08339" stroke-width="1.6">
+      <rect x="48" y="344" width="72" height="51" rx="8"/><rect x="133" y="344" width="72" height="51" rx="8"/>
+    </g>
+    <text x="84" y="377" text-anchor="middle" fill="#77521c">散件</text>
+    <text x="169" y="377" text-anchor="middle" fill="#77521c">道具</text>
+    <rect x="266" y="103" width="588" height="335" rx="14" fill="#dceee4"/>
+    <rect x="266" y="103" width="588" height="63" rx="14" fill="#176558"/>
+    <text x="289" y="143" fill="white" font-size="21">2-3　准备阶段　还剩 9 秒</text>
+    <rect x="665" y="115" width="169" height="39" rx="8" fill="#f9d288"/>
+    <text x="749" y="142" text-anchor="middle" font-size="21" font-weight="bold">上阵　5 / 6</text>
+    <text x="560" y="203" text-anchor="middle" fill="#486960" font-size="19">敌方方向 ↑</text>
+    <rect x="266" y="220" width="588" height="202" fill="url(#grid)"/>
+    <path d="M266 220H854" stroke="#769f90" stroke-dasharray="8 6" stroke-width="2"/>
+    <g fill="#32586a">
+      <rect x="406" y="243" width="87" height="48" rx="10"/>
+      <rect x="517" y="243" width="87" height="48" rx="10"/>
+      <rect x="628" y="243" width="87" height="48" rx="10"/>
+    </g>
+    <g fill="#176558"><rect x="343" y="348" width="87" height="48" rx="24"/><rect x="457" y="348" width="87" height="48" rx="24"/></g>
+    <g fill="white" text-anchor="middle" font-size="19">
+      <text x="449" y="274">近战</text><text x="560" y="274">主坦</text><text x="671" y="274">近战</text>
+      <text x="386" y="379">远程</text><text x="500" y="379">辅助</text>
+    </g>
+    <rect x="674" y="342" width="134" height="56" rx="15" fill="#fff5eb" stroke="#b44821" stroke-dasharray="6 4" stroke-width="2"/>
+    <text x="741" y="377" text-anchor="middle" fill="#983511" font-weight="bold">后排空位</text>
+    <rect x="870" y="103" width="224" height="335" rx="14" fill="white"/>
+    <text x="890" y="144" font-size="22" font-weight="bold">玩家列表</text>
+    <path d="M890 161H1074" stroke="#d6e3df" stroke-width="2"/>
+    <text x="890" y="198" fill="#42645d">自己的生命值</text>
+    <text x="890" y="246" font-weight="bold" font-size="30" fill="#176557">46</text>
+    <rect x="891" y="264" width="175" height="10" rx="5" fill="#dceee4"/><rect x="891" y="264" width="81" height="10" rx="5" fill="#176558"/>
+    <text x="890" y="326" fill="#42645d">查看对手后</text>
+    <text x="890" y="361" font-weight="bold">记得回自家</text>
+    <text x="890" y="396" font-weight="bold">再布阵</text>
+    <rect x="26" y="451" width="1068" height="80" rx="14" fill="#e1e7df"/>
+    <text x="47" y="499" font-size="22" font-weight="bold">备战席</text>
+    <text x="157" y="499" fill="#42645d">已经买到，还没上场</text>
+    <rect x="543" y="466" width="148" height="50" rx="25" fill="#ae441d"/>
+    <text x="617" y="499" text-anchor="middle" font-weight="bold" fill="white">远程棋子</text>
+    <path d="M693 490Q741 485 741 409" fill="none" stroke="#b44821" stroke-width="4" marker-end="url(#arrow)"/>
+    <text x="780" y="499" fill="#963814" font-weight="bold" font-size="20">拖上去，再确认 6 / 6</text>
+    <rect x="26" y="545" width="1068" height="94" rx="14" fill="#103c39"/>
+    <g fill="#f0faf3">
+      <text x="47" y="584" font-size="20" font-weight="bold">等级 6</text>
+      <text x="47" y="616" fill="#bfded3">经验 8 / 20</text>
+      <text x="270" y="584" font-size="20" font-weight="bold">局内商店</text>
+      <text x="270" y="616" fill="#bfded3">候选牌还没买</text>
+      <text x="631" y="601" text-anchor="middle" fill="#f9d288" font-size="22">刷新　·　锁店　·　买经验</text>
+      <text x="970" y="601" text-anchor="middle" font-size="22" font-weight="bold">金币 32</text>
+    </g>
+    <path d="M222 565V619M852 565V619" stroke="#49736a" stroke-width="2"/>
+  </g>
+</svg>
