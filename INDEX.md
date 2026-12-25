@@ -2,11 +2,13 @@
 
 **Windows 国服 PC 版**　·　简体中文　·　[12 篇基础教程](zh-CN/INDEX.md)
 
+第一次使用先看[如何设置短口令](README.md)。只需复制与这份目录放在一起的 [SKILL.md](SKILL.md) 的本机路径。下面各篇可以直接点开看，不用分别安装。
+
 | 想解决的问题 | 从这里开始 |
 | --- | --- |
 | 第一次使用，怎么让 Skydive 读到它？ | [安装与测试](README.md) |
-| 想让 Skydive 直接操作当前一局？ | 说“金铲铲，接手这局”。[查看实操口令与停止方式](SKILL.md) |
-| 阵容标记、卖牌和候补顺序怎么看？ | [用【阵容】、清备战席、把下一位上场的人排在最左侧](zh-CN/shop/SKILL.md) |
+| 想让 Skydive 全程玩一局？ | 说“金铲铲，开始游玩”。[查看实操口令与停止方式](SKILL.md) |
+| 怎么拦住对手追三星五费？ | [按人和英雄数牌](zh-CN/combat/SKILL.md)，六张起[买牌卡住并整理备战席](zh-CN/shop/SKILL.md) |
 | 这是什么游戏，第一轮怎么看？ | [一局怎么赢](zh-CN/first-game/SKILL.md) → [棋盘示意图](zh-CN/hud/SKILL.md) → [买牌](zh-CN/shop/SKILL.md) → [上场](zh-CN/deployment/SKILL.md) |
 | 会上场了，怎么变强？ | [升星和羁绊](zh-CN/stars-traits/SKILL.md)、[花钱与升级](zh-CN/economy/SKILL.md)、[装备](zh-CN/items/SKILL.md) |
 | 突然跳到另一个画面怎么办？ | [选秀与战利品](zh-CN/carousel-loot/SKILL.md)、[强化符文](zh-CN/augments/SKILL.md) |
