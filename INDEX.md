@@ -6,6 +6,7 @@
 | --- | --- |
 | 第一次使用，怎么让 Skydive 读到它？ | [安装与测试](README.md) |
 | 想让 Skydive 直接操作当前一局？ | 说“金铲铲，接手这局”。[查看实操口令与停止方式](SKILL.md) |
+| 阵容标记、卖牌和候补顺序怎么看？ | [用【阵容】、清备战席、把下一位上场的人排在最左侧](zh-CN/shop/SKILL.md) |
 | 这是什么游戏，第一轮怎么看？ | [一局怎么赢](zh-CN/first-game/SKILL.md) → [棋盘示意图](zh-CN/hud/SKILL.md) → [买牌](zh-CN/shop/SKILL.md) → [上场](zh-CN/deployment/SKILL.md) |
 | 会上场了，怎么变强？ | [升星和羁绊](zh-CN/stars-traits/SKILL.md)、[花钱与升级](zh-CN/economy/SKILL.md)、[装备](zh-CN/items/SKILL.md) |
 | 突然跳到另一个画面怎么办？ | [选秀与战利品](zh-CN/carousel-loot/SKILL.md)、[强化符文](zh-CN/augments/SKILL.md) |
