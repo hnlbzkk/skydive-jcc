@@ -60,3 +60,5 @@ sources:
 参考 [腾讯 · 金铲铲之战游戏介绍](https://www.taptap.cn/app/176937?os=pc) · [4399 公告区 · 新手站攻略](https://bbs.4399.cn/thread-view-tid-41755859) · [腾讯天游 · 产品介绍与版本记录](https://apps.apple.com/cn/app/id1478101301)
 
 [基础目录](../INDEX.md) · [回到实战规则](../../SKILL.md) · [下一篇 · 认清 PC 棋盘上的信息](../hud/SKILL.md)
+
+核对码　胜负入门 R3V

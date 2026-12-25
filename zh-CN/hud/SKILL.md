@@ -52,3 +52,5 @@ PC 端有多套鼠标操作方案，快捷键也可以自定义。先看现有�
 参考 [4399 公告区 · 新手站攻略](https://bbs.4399.cn/thread-view-tid-41755859) · [金铲铲之战 · PC 版上线公告](https://www.taptap.cn/moment/877554340288528895) · [17173 转刊 · PC 操作方案](https://news.17173.com/content/11152026/143554768.shtml)
 
 [基础目录](../INDEX.md) · [回到实战规则](../../SKILL.md) · [下一篇 · 买牌、刷新、锁店和卖牌](../shop/SKILL.md)
+
+核对码　棋盘界面 U5R

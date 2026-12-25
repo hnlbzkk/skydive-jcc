@@ -44,3 +44,5 @@ sources:
 参考 [金铲铲之战 · 双人作战 FAQ](https://www.taptap.cn/moment/266283489614106166) · [金铲铲之战 · 赛季机制示例](https://www.taptap.cn/game-event/14352)
 
 [基础目录](../INDEX.md) · [回到实战规则](../../SKILL.md) · [下一篇 · 看懂玩家常用说法](../glossary/SKILL.md)
+
+核对码　特殊模式 A2J

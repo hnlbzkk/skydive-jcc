@@ -52,3 +52,5 @@ sources:
 参考 [4399 公告区 · 新手站攻略](https://bbs.4399.cn/thread-view-tid-41755859) · [玩家整理 · 新手详细攻略](https://www.taptap.cn/moment/278859369712451731)
 
 [基础目录](../INDEX.md) · [回到实战规则](../../SKILL.md) · [下一篇 · 金币、利息和升级](../economy/SKILL.md)
+
+核对码　升星与羁绊 X9W

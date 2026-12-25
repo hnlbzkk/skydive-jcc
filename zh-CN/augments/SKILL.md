@@ -50,3 +50,5 @@ sources:
 参考 [金铲铲之战 · 强化符文调整示例](https://www.taptap.cn/moment/758343401325200548) · [4399 公告区 · 新手站攻略](https://bbs.4399.cn/thread-view-tid-41755859)
 
 [基础目录](../INDEX.md) · [回到实战规则](../../SKILL.md) · [下一篇 · 看战斗、查对手、找败因](../combat/SKILL.md)
+
+核对码　海克斯 Y3Y

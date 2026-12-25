@@ -54,3 +54,5 @@ sources:
 参考 [4399 公告区 · 新手站攻略](https://bbs.4399.cn/thread-view-tid-41755859) · [玩家整理 · 金铲铲术语](https://www.taptap.cn/moment/540934479900837024)
 
 [基础目录](../INDEX.md) · [回到实战规则](../../SKILL.md) · [下一篇 · 给装备、合成和用道具](../items/SKILL.md)
+
+核对码　金币与升级 Q3F

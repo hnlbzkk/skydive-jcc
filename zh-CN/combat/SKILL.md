@@ -69,3 +69,5 @@ sources:
 参考 [腾讯 · 金铲铲之战游戏介绍](https://www.taptap.cn/app/176937?os=pc) · [4399 公告区 · 新手站攻略](https://bbs.4399.cn/thread-view-tid-41755859)
 
 [基础目录](../INDEX.md) · [回到实战规则](../../SKILL.md) · [下一篇 · 标准局以外怎么玩](../modes/SKILL.md)
+
+核对码　战斗与侦察 X9K

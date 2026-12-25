@@ -49,3 +49,5 @@ sources:
 参考 [玩家整理 · 金铲铲术语](https://www.taptap.cn/moment/540934479900837024) · [4399 公告区 · 新手站攻略](https://bbs.4399.cn/thread-view-tid-41755859)
 
 [基础目录](../INDEX.md) · [回到实战规则](../../SKILL.md)
+
+核对码　玩家术语 R2C

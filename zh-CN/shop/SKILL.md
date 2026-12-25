@@ -79,3 +79,5 @@ sources:
 参考 [4399 公告区 · 新手站攻略](https://bbs.4399.cn/thread-view-tid-41755859) · [17173 转刊 · PC 操作方案](https://news.17173.com/content/11152026/143554768.shtml)
 
 [基础目录](../INDEX.md) · [回到实战规则](../../SKILL.md) · [下一篇 · 上场、下场和换位置](../deployment/SKILL.md)
+
+核对码　商店与备战席 T8T

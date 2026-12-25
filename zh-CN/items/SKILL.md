@@ -63,3 +63,5 @@ sources:
 参考 [4399 公告区 · 新手站攻略](https://bbs.4399.cn/thread-view-tid-41755859) · [17173 转刊 · 游戏设置 Tips](https://news.17173.com/content/12172026/104946844.shtml)
 
 [基础目录](../INDEX.md) · [回到实战规则](../../SKILL.md) · [下一篇 · 选秀和野怪掉落](../carousel-loot/SKILL.md)
+
+核对码　装备与道具 F3K
