@@ -62,6 +62,15 @@
         "modes",
         "glossary"
       ]
+    },
+    {
+      "id": "late-game",
+      "title": {
+        "zh-CN": "后期实战"
+      },
+      "skills": [
+        "pivot-95"
+      ]
     }
   ]
 }
