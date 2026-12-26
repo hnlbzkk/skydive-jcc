@@ -8,7 +8,7 @@
 | --- | --- |
 | 第一次使用，怎么让 Skydive 读到它？ | [安装与使用](README.md) |
 | 想让 Skydive 全程玩一局？ | 说“金铲铲，开始游玩”。[查看实操口令与停止方式](SKILL.md) |
-| 下局怎么记得上局的失误和妙手？ | [个人记忆的保存位置和用法](README.md#每一局的经验记在哪儿) |
+| 下局怎么记得上局的失误和妙手？ | [个人记忆的位置和用法](README.md#每一局的经验记在哪儿) · [固定复盘模板](SKILL.md#固定复盘模板) |
 | 我说“转95”后，怎样算转好了？ | [看谁接装、谁上场、谁在扛伤和输出](zh-CN/pivot-95/SKILL.md) |
 | 怎么拦住对手追三星五费？ | [按人和英雄数牌](zh-CN/combat/SKILL.md)，六张起[买牌卡住并整理备战席](zh-CN/shop/SKILL.md) |
 | 这是什么游戏，第一轮怎么看？ | [一局怎么赢](zh-CN/first-game/SKILL.md) → [棋盘示意图](zh-CN/hud/SKILL.md) → [买牌](zh-CN/shop/SKILL.md) → [上场](zh-CN/deployment/SKILL.md) |
