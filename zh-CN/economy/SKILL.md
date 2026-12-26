@@ -10,10 +10,10 @@ lang: zh-CN
 os: [windows]
 tags: ["经济","连胜","利息","拉人口"]
 sources:
-  - title: "4399 公告区 · 新手站攻略"
-    url: "https://bbs.4399.cn/thread-view-tid-41755859"
-  - title: "玩家整理 · 金铲铲术语"
-    url: "https://www.taptap.cn/moment/540934479900837024"
+  - title: "金铲铲之战国服官网 · 强化符文"
+    url: "https://jcc.qq.com/#/hex"
+  - title: "金铲铲之战国服官网 · 游戏公告"
+    url: "https://jcc.qq.com/#/news"
 ---
 
 # 金币、利息和升级
@@ -51,8 +51,8 @@ sources:
 
 ---
 
-参考 [4399 公告区 · 新手站攻略](https://bbs.4399.cn/thread-view-tid-41755859) · [玩家整理 · 金铲铲术语](https://www.taptap.cn/moment/540934479900837024)
+查利息、经验与刷新变化　[强化符文](https://jcc.qq.com/#/hex) · [游戏公告](https://jcc.qq.com/#/news)　先[核对赛季和模式](../../SEASON.md)。
 
 [基础目录](../INDEX.md) · [回到实战规则](../../SKILL.md) · [下一篇 · 给装备、合成和用道具](../items/SKILL.md)
 
-核对码　金币与升级 Q3F
+核对码　金币与升级 J9R

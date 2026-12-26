@@ -10,10 +10,10 @@ lang: zh-CN
 os: [windows]
 tags: ["术语","新手","黑话"]
 sources:
-  - title: "玩家整理 · 金铲铲术语"
-    url: "https://www.taptap.cn/moment/540934479900837024"
-  - title: "4399 公告区 · 新手站攻略"
-    url: "https://bbs.4399.cn/thread-view-tid-41755859"
+  - title: "金铲铲之战国服官网 · 英雄"
+    url: "https://jcc.qq.com/#/hero"
+  - title: "金铲铲之战国服官网 · 羁绊"
+    url: "https://jcc.qq.com/#/synergy"
 ---
 
 # 看懂玩家常用说法
@@ -49,8 +49,10 @@ sources:
 
 ---
 
-参考 [玩家整理 · 金铲铲术语](https://www.taptap.cn/moment/540934479900837024) · [4399 公告区 · 新手站攻略](https://bbs.4399.cn/thread-view-tid-41755859)
+查本季英雄和羁绊的正式名称　[英雄](https://jcc.qq.com/#/hero) · [羁绊](https://jcc.qq.com/#/synergy)　先[核对赛季和模式](../../SEASON.md)。
+
+[基础玩法与术语图解](../INDEX.md#基础玩法的长期参考)只作长期参考。
 
 [基础目录](../INDEX.md) · [回到实战规则](../../SKILL.md)
 
-核对码　玩家术语 G6M
+核对码　玩家术语 V2H

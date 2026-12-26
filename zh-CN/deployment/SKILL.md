@@ -10,10 +10,10 @@ lang: zh-CN
 os: [windows]
 tags: ["拖动","备战席","站位","换人"]
 sources:
-  - title: "4399 公告区 · 新手站攻略"
-    url: "https://bbs.4399.cn/thread-view-tid-41755859"
-  - title: "玩家整理 · 新手详细攻略"
-    url: "https://www.taptap.cn/moment/278859369712451731"
+  - title: "金铲铲之战国服官网 · 英雄"
+    url: "https://jcc.qq.com/#/hero"
+  - title: "金铲铲之战国服官网 · 羁绊"
+    url: "https://jcc.qq.com/#/synergy"
 ---
 
 # 上场、下场和换位置
@@ -48,8 +48,8 @@ sources:
 
 ---
 
-参考 [4399 公告区 · 新手站攻略](https://bbs.4399.cn/thread-view-tid-41755859) · [玩家整理 · 新手详细攻略](https://www.taptap.cn/moment/278859369712451731)
+查技能范围和站位要求　[英雄](https://jcc.qq.com/#/hero) · [羁绊](https://jcc.qq.com/#/synergy)　先[核对赛季和模式](../../SEASON.md)。
 
 [基础目录](../INDEX.md) · [回到实战规则](../../SKILL.md) · [下一篇 · 升星和凑羁绊](../stars-traits/SKILL.md)
 
-核对码　上场与换位 E7V
+核对码　上场与换位 C5G

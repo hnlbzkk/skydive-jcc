@@ -10,10 +10,10 @@ lang: zh-CN
 os: [windows]
 tags: ["升星","对子","羁绊","卡池"]
 sources:
-  - title: "4399 公告区 · 新手站攻略"
-    url: "https://bbs.4399.cn/thread-view-tid-41755859"
-  - title: "玩家整理 · 新手详细攻略"
-    url: "https://www.taptap.cn/moment/278859369712451731"
+  - title: "金铲铲之战国服官网 · 羁绊"
+    url: "https://jcc.qq.com/#/synergy"
+  - title: "金铲铲之战国服官网 · 英雄"
+    url: "https://jcc.qq.com/#/hero"
 ---
 
 # 升星和凑羁绊
@@ -49,8 +49,8 @@ sources:
 
 ---
 
-参考 [4399 公告区 · 新手站攻略](https://bbs.4399.cn/thread-view-tid-41755859) · [玩家整理 · 新手详细攻略](https://www.taptap.cn/moment/278859369712451731)
+查羁绊档位和参与英雄　[羁绊](https://jcc.qq.com/#/synergy) · [英雄](https://jcc.qq.com/#/hero)　先[核对赛季和模式](../../SEASON.md)。
 
 [基础目录](../INDEX.md) · [回到实战规则](../../SKILL.md) · [下一篇 · 金币、利息和升级](../economy/SKILL.md)
 
-核对码　升星与羁绊 X9W
+核对码　升星与羁绊 P2T

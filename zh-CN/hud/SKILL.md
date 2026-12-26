@@ -10,12 +10,8 @@ lang: zh-CN
 os: [windows]
 tags: ["界面","读图","人口","经验"]
 sources:
-  - title: "4399 公告区 · 新手站攻略"
-    url: "https://bbs.4399.cn/thread-view-tid-41755859"
-  - title: "金铲铲之战 · PC 版上线公告"
-    url: "https://www.taptap.cn/moment/877554340288528895"
-  - title: "17173 转刊 · PC 操作方案"
-    url: "https://news.17173.com/content/11152026/143554768.shtml"
+  - title: "金铲铲之战国服官网 · 游戏公告"
+    url: "https://jcc.qq.com/#/news"
 ---
 
 # 认清 PC 棋盘上的信息
@@ -49,8 +45,8 @@ PC 端有多套鼠标操作方案，快捷键也可以自定义。先看现有�
 
 ---
 
-参考 [4399 公告区 · 新手站攻略](https://bbs.4399.cn/thread-view-tid-41755859) · [金铲铲之战 · PC 版上线公告](https://www.taptap.cn/moment/877554340288528895) · [17173 转刊 · PC 操作方案](https://news.17173.com/content/11152026/143554768.shtml)
+查 PC 界面和操作变化　[游戏公告](https://jcc.qq.com/#/news)　先[核对赛季和模式](../../SEASON.md)。
 
 [基础目录](../INDEX.md) · [回到实战规则](../../SKILL.md) · [下一篇 · 买牌、刷新、锁店和卖牌](../shop/SKILL.md)
 
-核对码　棋盘界面 U5R
+核对码　棋盘界面 W8A
