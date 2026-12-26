@@ -54,5 +54,3 @@ sources:
 查利息、经验与刷新变化　[强化符文](https://jcc.qq.com/#/hex) · [游戏公告](https://jcc.qq.com/#/news)　先[核对赛季和模式](../../SEASON.md)。
 
 [基础目录](../INDEX.md) · [回到实战规则](../../SKILL.md) · [下一篇 · 给装备、合成和用道具](../items/SKILL.md)
-
-核对码　金币与升级 J9R

@@ -50,5 +50,3 @@ sources:
 查符文详情和近期调整　[强化符文](https://jcc.qq.com/#/hex) · [游戏公告](https://jcc.qq.com/#/news)　先[核对赛季和模式](../../SEASON.md)。
 
 [基础目录](../INDEX.md) · [回到实战规则](../../SKILL.md) · [下一篇 · 看战斗、查对手、找败因](../combat/SKILL.md)
-
-核对码　海克斯 Q4E

@@ -8,10 +8,13 @@
 | --- | --- |
 | 第一次使用，怎么让 Skydive 读到它？ | [安装与使用](README.md) |
 | 想让 Skydive 全程玩一局？ | 说“金铲铲，开始游玩”。[查看实操口令与停止方式](SKILL.md) |
+| 什么时候能看到操作解说？ | [首次看盘、分阶段侦察和关键决定](SKILL.md#局中怎样展示打法) |
 | 下局怎么记得上局的失误和妙手？ | [个人记忆的位置和用法](README.md#每一局的经验记在哪儿) · [固定复盘模板](SKILL.md#固定复盘模板) |
 | 我说“转95”后，怎样算转好了？ | [看谁接装、谁上场、谁在扛伤和输出](zh-CN/pivot-95/SKILL.md) |
 | 怎么拦住对手追三星五费？ | [按人和英雄数牌](zh-CN/combat/SKILL.md)，六张起[买牌卡住并整理备战席](zh-CN/shop/SKILL.md) |
 | 这是什么游戏，第一轮怎么看？ | [一局怎么赢](zh-CN/first-game/SKILL.md) → [棋盘示意图](zh-CN/hud/SKILL.md) → [买牌](zh-CN/shop/SKILL.md) → [上场](zh-CN/deployment/SKILL.md) |
+| 主羁绊配什么副羁绊，下一格上谁？ | [查受益人和换人损失](zh-CN/stars-traits/SKILL.md) |
+| 手里的散件能做什么，选秀该找哪件？ | [查合成列表和规划缺件](zh-CN/items/SKILL.md) |
 | 会上场了，怎么变强？ | [升星和羁绊](zh-CN/stars-traits/SKILL.md)、[花钱与升级](zh-CN/economy/SKILL.md)、[装备](zh-CN/items/SKILL.md) |
 | 突然跳到另一个画面怎么办？ | [选秀与战利品](zh-CN/carousel-loot/SKILL.md)、[强化符文](zh-CN/augments/SKILL.md) |
 | 输了怎么看原因？ | [战斗和对手](zh-CN/combat/SKILL.md)、[特殊模式](zh-CN/modes/SKILL.md)、[常用说法](zh-CN/glossary/SKILL.md) |

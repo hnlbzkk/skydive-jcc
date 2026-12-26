@@ -44,5 +44,3 @@ sources:
 查模式规则与生效时间　[特殊机制](https://jcc.qq.com/#/mech) · [游戏公告](https://jcc.qq.com/#/news)　先[核对赛季和模式](../../SEASON.md)。
 
 [基础目录](../INDEX.md) · [回到实战规则](../../SKILL.md) · [下一篇 · 看懂玩家常用说法](../glossary/SKILL.md)
-
-核对码　特殊模式 T3J
