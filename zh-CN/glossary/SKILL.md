@@ -3,13 +3,15 @@ name: jcc-glossary
 title: "看懂玩家常用说法"
 description: "把慢 D、打工、听牌、卡牌和追梦翻成看得见的动作。"
 app: jcc
-app_name: "金铲铲之战"
+app_name: "金铲铲之战 / 云顶之弈"
 app_version: "通用基础"
 category: games
 lang: zh-CN
 os: [windows]
 tags: ["术语","新手","黑话"]
 sources:
+  - title: "腾讯 · 云顶之弈主题站"
+    url: "https://lol.qq.com/tft/"
   - title: "金铲铲之战国服官网 · 英雄"
     url: "https://jcc.qq.com/#/hero"
   - title: "金铲铲之战国服官网 · 羁绊"
@@ -51,7 +53,7 @@ sources:
 
 ---
 
-查本季英雄和羁绊的正式名称　[英雄](https://jcc.qq.com/#/hero) · [羁绊](https://jcc.qq.com/#/synergy)　先[核对赛季和模式](../../SEASON.md)。
+查本季英雄和羁绊的正式名称　·　金铲铲 [英雄](https://jcc.qq.com/#/hero) · [羁绊](https://jcc.qq.com/#/synergy)　·　云顶 [主题站](https://lol.qq.com/tft/) · [区服与版本](../../SEASON.md#云顶之弈)
 
 [基础玩法与术语图解](../INDEX.md#基础玩法的长期参考)只作长期参考。
 

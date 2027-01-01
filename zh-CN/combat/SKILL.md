@@ -3,13 +3,15 @@ name: jcc-combat
 title: "看战斗、查对手、找败因"
 description: "从第一轮玩家对战起，第一波交手后切去看对手主力、装备、站位和备战席。后期逐家数五费，六张起就卡牌。试换主力一轮后决定去留。"
 app: jcc
-app_name: "金铲铲之战"
+app_name: "金铲铲之战 / 云顶之弈"
 app_version: "通用基础"
 category: games
 lang: zh-CN
 os: [windows]
 tags: ["战斗","侦察","同行","卡五费","复盘"]
 sources:
+  - title: "腾讯 · 云顶之弈主题站"
+    url: "https://lol.qq.com/tft/"
   - title: "金铲铲之战国服官网 · 英雄"
     url: "https://jcc.qq.com/#/hero"
   - title: "金铲铲之战国服官网 · 羁绊"
@@ -74,6 +76,6 @@ sources:
 
 ---
 
-查对手技能和羁绊效果　[英雄](https://jcc.qq.com/#/hero) · [羁绊](https://jcc.qq.com/#/synergy)　先[核对赛季和模式](../../SEASON.md)。
+查对手技能和羁绊效果　·　金铲铲 [英雄](https://jcc.qq.com/#/hero) · [羁绊](https://jcc.qq.com/#/synergy)　·　云顶 [主题站](https://lol.qq.com/tft/) · [区服与版本](../../SEASON.md#云顶之弈)
 
 [基础目录](../INDEX.md) · [回到实战规则](../../SKILL.md) · [下一篇 · 标准局以外怎么玩](../modes/SKILL.md)

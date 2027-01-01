@@ -3,13 +3,15 @@ name: jcc-first-game
 title: "一局怎么赢，第一轮做什么"
 description: "从第一枚棋子开始，分清赢一轮、进前四和拿第一。"
 app: jcc
-app_name: "金铲铲之战"
+app_name: "金铲铲之战 / 云顶之弈"
 app_version: "通用基础"
 category: games
 lang: zh-CN
 os: [windows]
 tags: ["入门","回合","胜负","血量"]
 sources:
+  - title: "腾讯 · 云顶之弈主题站"
+    url: "https://lol.qq.com/tft/"
   - title: "金铲铲之战国服官网 · 特殊机制"
     url: "https://jcc.qq.com/#/mech"
   - title: "金铲铲之战国服官网 · 游戏公告"
@@ -55,7 +57,7 @@ sources:
 
 ---
 
-查模式和胜负条件　[特殊机制](https://jcc.qq.com/#/mech) · [游戏公告](https://jcc.qq.com/#/news)　先[核对赛季和模式](../../SEASON.md)。
+查模式和胜负条件　·　金铲铲 [特殊机制](https://jcc.qq.com/#/mech) · [游戏公告](https://jcc.qq.com/#/news)　·　云顶 [主题站](https://lol.qq.com/tft/) · [区服与版本](../../SEASON.md#云顶之弈)
 
 [基础玩法与术语图解](../INDEX.md#基础玩法的长期参考)只作长期参考。
 

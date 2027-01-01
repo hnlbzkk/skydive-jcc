@@ -3,13 +3,15 @@ name: jcc-economy
 title: "金币、利息和升级"
 description: "分清买经验、搜牌和存钱各能解决什么问题。"
 app: jcc
-app_name: "金铲铲之战"
+app_name: "金铲铲之战 / 云顶之弈"
 app_version: "通用基础"
 category: games
 lang: zh-CN
 os: [windows]
 tags: ["经济","连胜","利息","拉人口"]
 sources:
+  - title: "腾讯 · 云顶之弈主题站"
+    url: "https://lol.qq.com/tft/"
   - title: "金铲铲之战国服官网 · 强化符文"
     url: "https://jcc.qq.com/#/hex"
   - title: "金铲铲之战国服官网 · 游戏公告"
@@ -55,6 +57,6 @@ sources:
 
 ---
 
-查利息、经验与刷新变化　[强化符文](https://jcc.qq.com/#/hex) · [游戏公告](https://jcc.qq.com/#/news)　先[核对赛季和模式](../../SEASON.md)。
+查利息、经验与刷新变化　·　金铲铲 [强化符文](https://jcc.qq.com/#/hex) · [游戏公告](https://jcc.qq.com/#/news)　·　云顶 [主题站](https://lol.qq.com/tft/) · [区服与版本](../../SEASON.md#云顶之弈)
 
 [基础目录](../INDEX.md) · [回到实战规则](../../SKILL.md) · [下一篇 · 给装备、合成和用道具](../items/SKILL.md)

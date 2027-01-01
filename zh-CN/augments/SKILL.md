@@ -3,13 +3,15 @@ name: jcc-augments
 title: "读懂强化符文"
 description: "看清奖励、条件、作用对象和生效时机，再决定是否刷新。"
 app: jcc
-app_name: "金铲铲之战"
+app_name: "金铲铲之战 / 云顶之弈"
 app_version: "通用基础"
 category: games
 lang: zh-CN
 os: [windows]
 tags: ["海克斯","强化符文","免费刷新"]
 sources:
+  - title: "腾讯 · 云顶之弈主题站"
+    url: "https://lol.qq.com/tft/"
   - title: "金铲铲之战国服官网 · 强化符文"
     url: "https://jcc.qq.com/#/hex"
   - title: "金铲铲之战国服官网 · 游戏公告"
@@ -47,6 +49,6 @@ sources:
 
 ---
 
-查符文详情和近期调整　[强化符文](https://jcc.qq.com/#/hex) · [游戏公告](https://jcc.qq.com/#/news)　先[核对赛季和模式](../../SEASON.md)。
+查符文详情和近期调整　·　金铲铲 [强化符文](https://jcc.qq.com/#/hex) · [游戏公告](https://jcc.qq.com/#/news)　·　云顶 [主题站](https://lol.qq.com/tft/) · [区服与版本](../../SEASON.md#云顶之弈)
 
 [基础目录](../INDEX.md) · [回到实战规则](../../SKILL.md) · [下一篇 · 看战斗、查对手、找败因](../combat/SKILL.md)

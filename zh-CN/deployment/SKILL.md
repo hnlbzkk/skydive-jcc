@@ -3,13 +3,15 @@ name: jcc-deployment
 title: "上场、下场和换位置"
 description: "用一轮布阵练习分清上场、替换和出售。"
 app: jcc
-app_name: "金铲铲之战"
+app_name: "金铲铲之战 / 云顶之弈"
 app_version: "通用基础"
 category: games
 lang: zh-CN
 os: [windows]
 tags: ["拖动","备战席","站位","换人"]
 sources:
+  - title: "腾讯 · 云顶之弈主题站"
+    url: "https://lol.qq.com/tft/"
   - title: "金铲铲之战国服官网 · 英雄"
     url: "https://jcc.qq.com/#/hero"
   - title: "金铲铲之战国服官网 · 羁绊"
@@ -31,6 +33,8 @@ sources:
 
 没出现交换提示，有备战席空位且时间够时，可以先下旧人再上新人。备战席已满时，别把棋子拖进出售区腾位置。画面弹回原位就重新看人数限制、是否能布阵和目标格。
 
+**换下就决定去留。** 确认新人已上场，旧人后续不用就立即卖掉。认准名字、星级、售价和装备去向，卖后核对余额、空格和返装。普通挂件也一样。需要继续卡对手或保留追梦目标时仍算有用。只有[能换回的旧主力](../../SKILL.md#换下的主力怎么处理)需要比较战力时才暂留一轮。
+
 **补人或换人前先查[自家羁绊的实际效果](../stars-traits/SKILL.md)。** 对照换前和换后人数、主力是否受益、是否需要相邻或分散。上完再核对实际档位和位置。
 
 **上场前后看备战席第一格。** 最左侧可用格放下一位最想上场的人。升级后先看实际人数和上阵的是谁，必要时手动补人或换人。每次上场、替换或合星后按[备战席排序方法](../shop/SKILL.md)把新的首选放回第一格，别假定系统会自动派对人。
@@ -50,6 +54,6 @@ sources:
 
 ---
 
-查技能范围和站位要求　[英雄](https://jcc.qq.com/#/hero) · [羁绊](https://jcc.qq.com/#/synergy)　先[核对赛季和模式](../../SEASON.md)。
+查技能范围和站位要求　·　金铲铲 [英雄](https://jcc.qq.com/#/hero) · [羁绊](https://jcc.qq.com/#/synergy)　·　云顶 [主题站](https://lol.qq.com/tft/) · [区服与版本](../../SEASON.md#云顶之弈)
 
 [基础目录](../INDEX.md) · [回到实战规则](../../SKILL.md) · [下一篇 · 升星和凑羁绊](../stars-traits/SKILL.md)

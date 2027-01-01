@@ -3,13 +3,15 @@ name: jcc-carousel-loot
 title: "选秀和野怪掉落"
 description: "选秀时按缺口认装备、跟住携带者、核对实收。野怪后再查大彩球和背包。"
 app: jcc
-app_name: "金铲铲之战"
+app_name: "金铲铲之战 / 云顶之弈"
 app_version: "通用基础"
 category: games
 lang: zh-CN
 os: [windows]
 tags: ["选秀","野怪","大彩球","战利品"]
 sources:
+  - title: "腾讯 · 云顶之弈主题站"
+    url: "https://lol.qq.com/tft/"
   - title: "金铲铲之战国服官网 · 装备"
     url: "https://jcc.qq.com/#/quipment"
   - title: "金铲铲之战国服官网 · 特殊机制"
@@ -48,6 +50,6 @@ sources:
 
 ---
 
-查选秀装备和特殊奖励　[装备](https://jcc.qq.com/#/quipment) · [特殊机制](https://jcc.qq.com/#/mech)　先[核对赛季和模式](../../SEASON.md)。
+查选秀装备和特殊奖励　·　金铲铲 [装备](https://jcc.qq.com/#/quipment) · [特殊机制](https://jcc.qq.com/#/mech)　·　云顶 [主题站](https://lol.qq.com/tft/) · [区服与版本](../../SEASON.md#云顶之弈)
 
 [基础目录](../INDEX.md) · [回到实战规则](../../SKILL.md) · [下一篇 · 读懂强化符文](../augments/SKILL.md)

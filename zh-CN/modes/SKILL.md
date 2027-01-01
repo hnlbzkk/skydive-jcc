@@ -3,13 +3,15 @@ name: jcc-modes
 title: "标准局以外怎么玩"
 description: "遇到双人、限时或陌生玩法，先核对淘汰和资源规则。"
 app: jcc
-app_name: "金铲铲之战"
+app_name: "金铲铲之战 / 云顶之弈"
 app_version: "通用基础"
 category: games
 lang: zh-CN
 os: [windows]
 tags: ["双人","特殊模式","版本"]
 sources:
+  - title: "腾讯 · 云顶之弈主题站"
+    url: "https://lol.qq.com/tft/"
   - title: "金铲铲之战国服官网 · 特殊机制"
     url: "https://jcc.qq.com/#/mech"
   - title: "金铲铲之战国服官网 · 游戏公告"
@@ -37,10 +39,10 @@ sources:
 
 ## 碰到新版本
 
-先读游戏内说明，任何机制仍不懂都可自行用浏览器搜索。按[赛季资料](../../SEASON.md)优先核对国服官方资料。对局中先处理操作和侦察，回到自家有空再查。不要把其他模式或云顶之弈的数值直接套过来。冲突只记录在赛季资料或局后反馈里，基础篇和打法需要玩家确认才改。
+先读游戏内说明，任何机制仍不懂都可自行用浏览器搜索。按[赛季资料](../../SEASON.md)优先核对当前游戏和区服的官方资料。对局中先处理操作和侦察，回到自家有空再查。金铲铲和云顶各自核对，不能跨游戏或模式套用数值。冲突只记录在赛季资料或局后反馈里，基础篇和打法需要玩家确认才改。
 
 ---
 
-查模式规则与生效时间　[特殊机制](https://jcc.qq.com/#/mech) · [游戏公告](https://jcc.qq.com/#/news)　先[核对赛季和模式](../../SEASON.md)。
+查模式规则与生效时间　·　金铲铲 [特殊机制](https://jcc.qq.com/#/mech) · [游戏公告](https://jcc.qq.com/#/news)　·　云顶 [主题站](https://lol.qq.com/tft/) · [区服与版本](../../SEASON.md#云顶之弈)
 
 [基础目录](../INDEX.md) · [回到实战规则](../../SKILL.md) · [下一篇 · 看懂玩家常用说法](../glossary/SKILL.md)
